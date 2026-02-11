@@ -1,0 +1,1 @@
+{"intent_names": ["open_app", "close_app", "system_control", "compose_message", "query_time", "query_weather", "set_reminder", "search_web", "greeting", "goodbye", "help"], "model_config": {"vocab_size": 154, "embedding_dim": 128, "hidden_dim": 256, "num_classes": 11}}

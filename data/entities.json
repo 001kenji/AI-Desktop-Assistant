@@ -1,0 +1,19 @@
+{
+  "entities": [
+    {
+      "name": "application",
+      "type": "application",
+      "examples": ["chrome", "firefox", "notepad", "calculator"]
+    },
+    {
+      "name": "action",
+      "type": "action",
+      "examples": ["open", "close", "run", "execute"]
+    },
+    {
+      "name": "file_path",
+      "type": "path",
+      "examples": ["C:\\Users\\", "Desktop", "Downloads"]
+    }
+  ]
+}

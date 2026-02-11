@@ -1,0 +1,175 @@
+{
+  "intents": [
+    {
+      "intent": "open_app",
+      "description": "Open or launch an application",
+      "examples": [
+        "Open Chrome",
+        "Launch VSCode", 
+        "Start Spotify",
+        "Open Microsoft Word",
+        "Launch calculator",
+        "Start the browser",
+        "Open my email client",
+        "Launch terminal",
+        "Open settings",
+        "Start notepad",
+        "Open file manager",
+        "Launch music player",
+        "Open {app_name}",
+        "Launch {app_name}",
+        "Start {app_name}",
+        "Can you open {app_name}",
+        "I need to use {app_name}",
+        "Get {app_name} running",
+        "Boot up {app_name}"
+      ],
+      "slots": ["app_name"]
+    },
+    {
+      "intent": "close_app",
+      "description": "Close or quit an application",
+      "examples": [
+        "Close Chrome",
+        "Quit Spotify",
+        "Exit VSCode",
+        "Close {app_name}",
+        "Shut down {app_name}",
+        "Kill {app_name} process",
+        "Force quit {app_name}"
+      ],
+      "slots": ["app_name"]
+    },
+    {
+      "intent": "system_control",
+      "description": "Control system settings like volume, brightness",
+      "examples": [
+        "Turn up the volume",
+        "Lower brightness",
+        "Mute the sound",
+        "Set volume to 50 percent",
+        "Increase brightness",
+        "Decrease volume",
+        "Maximize volume",
+        "Minimize brightness",
+        "Turn on dark mode",
+        "Enable night light",
+        "Put computer to sleep",
+        "Lock the screen",
+        "Shut down the computer",
+        "Restart the system"
+      ],
+      "slots": ["setting_type", "value"]
+    },
+    {
+      "intent": "compose_message",
+      "description": "Send a message via approved API",
+      "examples": [
+        "Send a message to {contact_name}",
+        "Text {contact_name} saying {message_body}",
+        "Message {contact_name} {message_body}",
+        "WhatsApp {contact_name} that {message_body}",
+        "Send {contact_name} a text saying {message_body}",
+        "Notify {contact_name} about {message_body}"
+      ],
+      "slots": ["contact_name", "message_body", "platform"]
+    },
+    {
+      "intent": "query_time",
+      "description": "Ask about current time",
+      "examples": [
+        "What time is it",
+        "What's the current time",
+        "Tell me the time",
+        "Current time",
+        "What time is it now",
+        "Do you know what time it is"
+      ],
+      "slots": []
+    },
+    {
+      "intent": "query_weather",
+      "description": "Ask about weather",
+      "examples": [
+        "What's the weather like",
+        "How's the weather today",
+        "Weather forecast",
+        "Is it going to rain",
+        "What's the temperature",
+        "Weather in {location}",
+        "How hot is it outside"
+      ],
+      "slots": ["location", "time"]
+    },
+    {
+      "intent": "set_reminder",
+      "description": "Set a reminder or alarm",
+      "examples": [
+        "Remind me to {task} at {time}",
+        "Set a reminder for {task}",
+        "Alarm for {time}",
+        "Remind me about {task} in {duration}",
+        "Notify me when it's {time}",
+        "Set reminder {task}"
+      ],
+      "slots": ["task", "time", "duration"]
+    },
+    {
+      "intent": "search_web",
+      "description": "Search the internet",
+      "examples": [
+        "Search for {query}",
+        "Google {query}",
+        "Look up {query}",
+        "Find information about {query}",
+        "Search the web for {query}",
+        "What is {query}"
+      ],
+      "slots": ["query"]
+    },
+    {
+      "intent": "greeting",
+      "description": "Greeting the assistant",
+      "examples": [
+        "Hello",
+        "Hi there",
+        "Hey assistant",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "What's up",
+        "Howdy"
+      ],
+      "slots": []
+    },
+    {
+      "intent": "goodbye",
+      "description": "Ending the conversation",
+      "examples": [
+        "Goodbye",
+        "Bye",
+        "See you later",
+        "Exit",
+        "Quit",
+        "Shut down",
+        "I'm done",
+        "That's all"
+      ],
+      "slots": []
+    },
+    {
+      "intent": "help",
+      "description": "Request assistance",
+      "examples": [
+        "Help",
+        "What can you do",
+        "Show me commands",
+        "How do I use this",
+        "What are your capabilities",
+        "Assist me",
+        "I need help"
+      ],
+      "slots": []
+    }
+  ]
+}
